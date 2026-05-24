@@ -1,0 +1,8 @@
+{
+  "/page": "app/page.js",
+  "/workspace-center/page": "app/workspace-center/page.js",
+  "/projects/page": "app/projects/page.js",
+  "/ai-cartoon-studio/page": "app/ai-cartoon-studio/page.js",
+  "/prompt-lab/page": "app/prompt-lab/page.js",
+  "/ai-feed/page": "app/ai-feed/page.js"
+}
